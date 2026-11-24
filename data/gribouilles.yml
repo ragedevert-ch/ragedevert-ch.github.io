@@ -1,5 +1,15 @@
 # Synced from CSA Admin Atom feed — do not hand-edit
 ---
+- id: 228
+  title: Gribouille du 25 novembre
+  published_at: '2026-11-24T13:10:02+01:00'
+  updated_at: '2026-11-24T13:10:02+01:00'
+  content_digest: 9fadc8183c3049dc5364c9d1ab406032f90b9802214c302cd4d115c49817bd46
+  summary: Bonjour et bienvenue dans la gribouille ! Un joyeux anniversaire à tous
+    les Panais en cette semaine de la Sainte Panais. DoucetteCarottes (les dernières
+    2e choix, ensuite, vous en aurez des suuuuper jolies)PoireauxAilChouxPetits Choux-fleur
+    ou Romanesco (pour certainxs). Certa...
+  entry: gribouille_entries/228.yml
 - id: 227
   title: Gribouille du 18 novembre 2026
   published_at: '2026-11-17T12:51:54+01:00'
