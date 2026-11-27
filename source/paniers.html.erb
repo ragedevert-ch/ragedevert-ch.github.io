@@ -1,6 +1,6 @@
 ---
 title: Paniers
-description: Tailles, tarifs, distribution et fonctionnement des paniers de légumes bio de Rage de Vert.
+description: Tailles, tarifs, réduction de prix, distribution et fonctionnement des paniers de légumes bio de Rage de Vert.
 ---
 
 <section class="page-header">
@@ -83,7 +83,48 @@ description: Tailles, tarifs, distribution et fonctionnement des paniers de lég
   </div>
 </section>
 
-<section class="section" id="distribution">
+<section class="section paniers-reduction" id="reduction">
+  <div class="container paniers-reduction-grid">
+    <div class="paniers-reduction-copy">
+      <p class="eyebrow">Réduction de prix</p>
+      <h2>40 % de réduction sur votre abonnement</h2>
+      <p class="paniers-reduction-lead">Faire partie d’un réseau d’agriculture solidaire ne devrait pas être une question d’argent.</p>
+      <p>Rage de Vert bénéficie d’un financement du canton de Neuchâtel, dans le cadre du programme « Vivre et Agir Ensemble ». Cette aide rend l’abonnement accessible aux personnes titulaires de la <strong>CarteCulture (Caritas)</strong> et à celles qui sont inscrites auprès d’un <strong>guichet social</strong>.</p>
+      <ul class="takeaway-list paniers-reduction-steps">
+        <li><strong>Nouvelle inscription avec CarteCulture:</strong> choisissez la réduction directement dans le formulaire et renseignez les informations de votre carte.</li>
+        <li><strong>Guichet social ou déjà membre:</strong> écrivez‑nous à <%= link_to site_email, "mailto:#{site_email}" %> pour activer la réduction sur votre abonnement.</li>
+      </ul>
+      <div class="button-row">
+        <%= action_link_to 'S’inscrire avec une réduction', "#{signup_url}?member%5Bwaiting_price_reduction_id%5D=2", 'signup', class: 'button', 'data-umami-event-place': 'reduction' %>
+      </div>
+    </div>
+
+    <aside class="notice paniers-reduction-panel" aria-labelledby="paniers-reduction-prices-title">
+      <p class="eyebrow">Programme « Vivre et Agir Ensemble »</p>
+      <h3 id="paniers-reduction-prices-title">Tarifs réduits (-40 %)</h3>
+      <ul class="reduction-price-list">
+        <li>
+          <span class="fact-label">Petit · 1 personne</span>
+          <strong>10.50 CHF <small>/ panier</small></strong>
+          <span class="reduction-price-meta">441 CHF pour 42 livraisons · env. 36.75 CHF / mois</span>
+        </li>
+        <li>
+          <span class="fact-label">Moyen · 2–3 personnes</span>
+          <strong>15 CHF <small>/ panier</small></strong>
+          <span class="reduction-price-meta">630 CHF pour 42 livraisons · env. 52.50 CHF / mois</span>
+        </li>
+        <li>
+          <span class="fact-label">Grand · 4–5 personnes</span>
+          <strong>21.75 CHF <small>/ panier</small></strong>
+          <span class="reduction-price-meta">913.50 CHF pour 42 livraisons · env. 76 CHF / mois</span>
+        </li>
+      </ul>
+      <p class="reduction-price-note">Tarifs indicatifs des paniers hors cotisation annuelle (30 CHF). Le formulaire d’inscription calcule automatiquement le montant final avec la réduction.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="section section-alt" id="distribution">
   <div class="container">
     <div class="section-header">
       <p class="eyebrow">Distribution</p>
@@ -136,7 +177,7 @@ description: Tailles, tarifs, distribution et fonctionnement des paniers de lég
   </div>
 </section>
 
-<section class="section section-alt paniers-seasons">
+<section class="section paniers-seasons">
   <div class="container">
     <div class="section-header">
       <p class="eyebrow">Saisons</p>
@@ -163,7 +204,7 @@ description: Tailles, tarifs, distribution et fonctionnement des paniers de lég
   </div>
 </section>
 
-<section class="section" id="demi-journees">
+<section class="section section-alt" id="demi-journees">
   <div class="container">
     <div class="section-header">
       <p class="eyebrow">Vie associative</p>
