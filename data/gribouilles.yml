@@ -1,5 +1,15 @@
 # Synced from CSA Admin Atom feed — do not hand-edit
 ---
+- id: 230
+  title: Gribouille du 9 décembre
+  published_at: '2026-12-08T15:33:36+01:00'
+  updated_at: '2026-12-08T15:33:37+01:00'
+  content_digest: cd33b309032335e8e26feae219da35add0faea0bdac014769ea4b9bb50977c64
+  summary: Mais c&#39;est un mail de Sophie, des &quot;Pains de Sophie&quot; ou quoi?
+    Mais nooooon c&#39;est bien la gribouille de Rage de Vert! C&#39;est notre nouvelle
+    fonctionnalité qui permet de mettre des COULEURS ! Vous aimez bien? Car franchement
+    nous on adore, ça pique un peu les...
+  entry: gribouille_entries/230.yml
 - id: 229
   title: Gribouille du 2 décembre 2026
   published_at: '2026-12-01T13:42:18+01:00'
