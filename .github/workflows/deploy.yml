@@ -34,6 +34,9 @@ jobs:
       - name: Check local links
         run: ruby scripts/check_static_links.rb build
 
+      - name: Check gallery links
+        run: ruby scripts/check_gallery_links.rb
+
       - name: Setup Pages
         if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v6

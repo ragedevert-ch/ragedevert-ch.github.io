@@ -13,4 +13,5 @@ description = "Build the site and check local links"
 run = [
   "bundle exec middleman build",
   "ruby scripts/check_static_links.rb build",
+  "ruby scripts/check_gallery_links.rb",
 ]

@@ -6,6 +6,14 @@ require 'json'
 
 activate :livereload
 
+# Tilt 2.9+ registers ".html.erb" as its own extension, so pages no longer
+# fall through to the ".erb" template Middleman installs. That template sets
+# __in_erb_template, which block helpers need in order to emit their tags.
+# Without this, `<% link_to ... do %>` on .html.erb pages drops the <a>.
+after_configuration do
+  Tilt.prefer(::Middleman::Renderers::ERb::Template, 'html.erb')
+end
+
 set :layout, :default
 
 set :css_dir, 'assets/css'
