@@ -6,7 +6,7 @@ The current review host is `http://new.ragedevert.ch`. The final production cano
 
 ## Prerequisites
 
-- Ruby version from `.ruby-version`
+- Ruby from `mise.toml` (synced to `.ruby-version` by `bin/upgrade`)
 - Bundler
 - ImageMagick for image preparation scripts (`brew install imagemagick` on macOS)
 

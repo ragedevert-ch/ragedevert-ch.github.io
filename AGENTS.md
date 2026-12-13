@@ -28,7 +28,7 @@ Project-specific guidance for the Rage de Vert static site.
 
 ## Prerequisites
 
-- Ruby version is pinned in `.ruby-version`.
+- Ruby version is pinned in `mise.toml`. `bin/upgrade` syncs `.ruby-version` from that pin; GitHub Actions `ruby/setup-ruby` reads `.ruby-version`.
 - Install dependencies with `bundle install`.
 - ImageMagick is required for gallery, logo, vegetable, and Gribouille image preparation scripts (`brew install imagemagick` on macOS).
 
