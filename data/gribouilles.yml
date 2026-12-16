@@ -1,5 +1,15 @@
 # Synced from CSA Admin Atom feed — do not hand-edit
 ---
+- id: 231
+  title: Gribouille du 16 décembre
+  published_at: '2026-12-15T16:41:46+01:00'
+  updated_at: '2026-12-15T16:41:46+01:00'
+  content_digest: 741f01f6638806e174e105ee042a8ae5c98f4c2c9bcc343815ab0a1e123388e6
+  summary: C&#39;est la dernière Gribouille de l&#39;année. Nous arrivons à Noël bien
+    fatigués, mais très contents d&#39;énormément de choses réalisées dans les conditions
+    particulières de cette année. Encore un tout grand merci pour le &quot;Tour d&#39;engagement&quot;
+    auquel vous avez ...
+  entry: gribouille_entries/231.yml
 - id: 230
   title: Gribouille du 9 décembre
   published_at: '2026-12-08T15:33:36+01:00'
